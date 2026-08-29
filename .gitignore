@@ -1,0 +1,12 @@
+target/
+build/
+dist/
+nbproject/private/
+*.class
+*.jar
+*.war
+*.ear
+.idea/
+.vscode/
+*.iml
+.DS_Store
